@@ -1,0 +1,12 @@
+*.py text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+data/*.json -text
+runs/*.json -text
+*.png binary
+*.jpg binary
+*.ttf binary
