@@ -1,0 +1,345 @@
+{
+  "normal": {
+    "correct": 92,
+    "total": 144,
+    "accuracy": 0.6388888888888888,
+    "paired_count_accuracy": 0.4166666666666667,
+    "complete_pairs": 12,
+    "per_family": {
+      "count": {
+        "correct": 16,
+        "total": 24
+      },
+      "restock": {
+        "correct": 19,
+        "total": 24
+      },
+      "price_binding": {
+        "correct": 21,
+        "total": 24
+      },
+      "misplacement": {
+        "correct": 2,
+        "total": 24
+      },
+      "inventory_value": {
+        "correct": 16,
+        "total": 24
+      },
+      "spatial": {
+        "correct": 18,
+        "total": 24
+      }
+    }
+  },
+  "normal_health": {
+    "failed_scene_ids": [
+      "shifted-100-changed",
+      "standard-103-changed"
+    ],
+    "malformed_scene_ids": [],
+    "explicit_null_answers": 1,
+    "missing_fields_in_valid_responses": 0,
+    "completed_response_score": {
+      "correct": 92,
+      "total": 132,
+      "accuracy": 0.696969696969697,
+      "paired_count_accuracy": 0.5,
+      "complete_pairs": 10,
+      "per_family": {
+        "count": {
+          "correct": 16,
+          "total": 22
+        },
+        "restock": {
+          "correct": 19,
+          "total": 22
+        },
+        "price_binding": {
+          "correct": 21,
+          "total": 22
+        },
+        "misplacement": {
+          "correct": 2,
+          "total": 22
+        },
+        "inventory_value": {
+          "correct": 16,
+          "total": 22
+        },
+        "spatial": {
+          "correct": 18,
+          "total": 22
+        }
+      }
+    }
+  },
+  "text_only": {
+    "correct": 3,
+    "total": 36,
+    "accuracy": 0.08333333333333333,
+    "paired_count_accuracy": 0.0,
+    "complete_pairs": 3,
+    "per_family": {
+      "count": {
+        "correct": 1,
+        "total": 6
+      },
+      "restock": {
+        "correct": 1,
+        "total": 6
+      },
+      "price_binding": {
+        "correct": 0,
+        "total": 6
+      },
+      "misplacement": {
+        "correct": 0,
+        "total": 6
+      },
+      "inventory_value": {
+        "correct": 1,
+        "total": 6
+      },
+      "spatial": {
+        "correct": 0,
+        "total": 6
+      }
+    }
+  },
+  "text_only_health": {
+    "failed_scene_ids": [],
+    "malformed_scene_ids": [],
+    "explicit_null_answers": 21,
+    "missing_fields_in_valid_responses": 0,
+    "completed_response_score": {
+      "correct": 3,
+      "total": 36,
+      "accuracy": 0.08333333333333333,
+      "paired_count_accuracy": 0.0,
+      "complete_pairs": 3,
+      "per_family": {
+        "count": {
+          "correct": 1,
+          "total": 6
+        },
+        "restock": {
+          "correct": 1,
+          "total": 6
+        },
+        "price_binding": {
+          "correct": 0,
+          "total": 6
+        },
+        "misplacement": {
+          "correct": 0,
+          "total": 6
+        },
+        "inventory_value": {
+          "correct": 1,
+          "total": 6
+        },
+        "spatial": {
+          "correct": 0,
+          "total": 6
+        }
+      }
+    }
+  },
+  "ocr_on_same_24_images": {
+    "correct": 93,
+    "total": 144,
+    "accuracy": 0.6458333333333334,
+    "paired_count_accuracy": 0.3333333333333333,
+    "complete_pairs": 12,
+    "per_family": {
+      "count": {
+        "correct": 9,
+        "total": 24
+      },
+      "restock": {
+        "correct": 12,
+        "total": 24
+      },
+      "price_binding": {
+        "correct": 24,
+        "total": 24
+      },
+      "misplacement": {
+        "correct": 15,
+        "total": 24
+      },
+      "inventory_value": {
+        "correct": 9,
+        "total": 24
+      },
+      "spatial": {
+        "correct": 24,
+        "total": 24
+      }
+    }
+  },
+  "ocr_on_same_completed_normal_images": {
+    "correct": 84,
+    "total": 132,
+    "accuracy": 0.6363636363636364,
+    "paired_count_accuracy": 0.3,
+    "complete_pairs": 10,
+    "per_family": {
+      "count": {
+        "correct": 8,
+        "total": 22
+      },
+      "restock": {
+        "correct": 10,
+        "total": 22
+      },
+      "price_binding": {
+        "correct": 22,
+        "total": 22
+      },
+      "misplacement": {
+        "correct": 14,
+        "total": 22
+      },
+      "inventory_value": {
+        "correct": 8,
+        "total": 22
+      },
+      "spatial": {
+        "correct": 22,
+        "total": 22
+      }
+    }
+  },
+  "matched_six_image_control_comparison": {
+    "normal_pilot": {
+      "correct": 30,
+      "total": 36,
+      "accuracy": 0.8333333333333334,
+      "paired_count_accuracy": 1.0,
+      "complete_pairs": 3,
+      "per_family": {
+        "count": {
+          "correct": 6,
+          "total": 6
+        },
+        "restock": {
+          "correct": 6,
+          "total": 6
+        },
+        "price_binding": {
+          "correct": 6,
+          "total": 6
+        },
+        "misplacement": {
+          "correct": 0,
+          "total": 6
+        },
+        "inventory_value": {
+          "correct": 6,
+          "total": 6
+        },
+        "spatial": {
+          "correct": 6,
+          "total": 6
+        }
+      }
+    },
+    "text_only": {
+      "correct": 3,
+      "total": 36,
+      "accuracy": 0.08333333333333333,
+      "paired_count_accuracy": 0.0,
+      "complete_pairs": 3,
+      "per_family": {
+        "count": {
+          "correct": 1,
+          "total": 6
+        },
+        "restock": {
+          "correct": 1,
+          "total": 6
+        },
+        "price_binding": {
+          "correct": 0,
+          "total": 6
+        },
+        "misplacement": {
+          "correct": 0,
+          "total": 6
+        },
+        "inventory_value": {
+          "correct": 1,
+          "total": 6
+        },
+        "spatial": {
+          "correct": 0,
+          "total": 6
+        }
+      }
+    }
+  },
+  "normal_seeds": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "sources": [
+    "run_20261206_192157_93c93c",
+    "run_20261206_192408_ab4c04",
+    "run_20261206_191216_a302f1",
+    "template_ocr"
+  ],
+  "recovery": {
+    "id": "run_20261206_193410_recovery",
+    "correct": 102,
+    "total": 144,
+    "accuracy": 0.7083333333333334,
+    "paired_count_accuracy": 0.5833333333333334,
+    "successful_requests": 24,
+    "request_count": 24,
+    "parent_run_id": "run_20261206_192157_93c93c",
+    "reused_scene_responses": 22,
+    "new_scene_requests": 2,
+    "new_http_attempts": 2,
+    "recovered_scene_ids": [
+      "shifted-100-changed",
+      "standard-103-changed"
+    ],
+    "parent_run_sha256": "d9c916c53b8aa29ee11f41d4be5883ece70986bd688eca89b1eb7529710bf413",
+    "per_family": {
+      "count": {
+        "correct": 18,
+        "total": 24
+      },
+      "restock": {
+        "correct": 21,
+        "total": 24
+      },
+      "price_binding": {
+        "correct": 23,
+        "total": 24
+      },
+      "misplacement": {
+        "correct": 2,
+        "total": 24
+      },
+      "inventory_value": {
+        "correct": 18,
+        "total": 24
+      },
+      "spatial": {
+        "correct": 20,
+        "total": 24
+      }
+    }
+  },
+  "recovered_normal_on_control_images": {
+    "correct": 27,
+    "total": 36,
+    "accuracy": 0.75,
+    "paired_count_accuracy": 0.6666666666666666
+  }
+}

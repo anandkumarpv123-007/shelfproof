@@ -1,0 +1,243 @@
+{
+  "model": "Tesseract / same Gemini pilot images",
+  "kind": "visual_baseline",
+  "accuracy": 0.7222222222222222,
+  "correct": 26,
+  "total": 36,
+  "missing_answers": 0,
+  "paired_count_accuracy": 0.6666666666666666,
+  "count_delta_accuracy": 1.0,
+  "complete_pairs": 3,
+  "per_family": {
+    "count": {
+      "correct": 4,
+      "total": 6
+    },
+    "restock": {
+      "correct": 4,
+      "total": 6
+    },
+    "price_binding": {
+      "correct": 6,
+      "total": 6
+    },
+    "misplacement": {
+      "correct": 2,
+      "total": 6
+    },
+    "inventory_value": {
+      "correct": 4,
+      "total": 6
+    },
+    "spatial": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "per_difficulty": {
+    "dense": {
+      "correct": 6,
+      "total": 12
+    },
+    "shifted": {
+      "correct": 10,
+      "total": 12
+    },
+    "standard": {
+      "correct": 10,
+      "total": 12
+    }
+  },
+  "wilson_95_descriptive": [
+    0.5600719978365485,
+    0.841518299741862
+  ],
+  "interval_note": "Question-level descriptive interval; within-scene correlation means this is not a population confidence claim.",
+  "rows": [
+    {
+      "id": "standard-100-base",
+      "pair_id": "standard-100",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 2,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": false,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-100-changed",
+      "pair_id": "standard-100",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": false,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-100-base",
+      "pair_id": "dense-100",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 4,
+        "inventory_value": 430,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": 2,
+        "restock": 1,
+        "price_binding": 86,
+        "misplacement": 4,
+        "inventory_value": 172,
+        "spatial": "T30"
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": false,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-100-changed",
+      "pair_id": "dense-100",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 5,
+        "inventory_value": 344,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 86,
+        "misplacement": 5,
+        "inventory_value": 86,
+        "spatial": "T30"
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": false,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-100-base",
+      "pair_id": "shifted-100",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 2,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": false,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-100-changed",
+      "pair_id": "shifted-100",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": false,
+        "inventory_value": true,
+        "spatial": true
+      }
+    }
+  ],
+  "id": "ocr_matched_a302f1",
+  "timestamp": "2026-12-06T13:44:50.226377+00:00",
+  "source_run": "template_ocr",
+  "matched_to_run": "run_20261206_191216_a302f1",
+  "note": "Rescored existing image-only OCR predictions on exactly the six Gemini pilot images. No OCR rerun or API request occurred. Shares the original fixed-layout prior; this is a matched subset, not an additional independent experiment."
+}

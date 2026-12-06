@@ -1,0 +1,614 @@
+{
+  "model": "gemini-3.5-flash-lite / text_only",
+  "kind": "real_model",
+  "accuracy": 0.08333333333333333,
+  "correct": 3,
+  "total": 36,
+  "missing_answers": 0,
+  "paired_count_accuracy": 0.0,
+  "count_delta_accuracy": 0.0,
+  "complete_pairs": 3,
+  "per_family": {
+    "count": {
+      "correct": 1,
+      "total": 6
+    },
+    "restock": {
+      "correct": 1,
+      "total": 6
+    },
+    "price_binding": {
+      "correct": 0,
+      "total": 6
+    },
+    "misplacement": {
+      "correct": 0,
+      "total": 6
+    },
+    "inventory_value": {
+      "correct": 1,
+      "total": 6
+    },
+    "spatial": {
+      "correct": 0,
+      "total": 6
+    }
+  },
+  "per_difficulty": {
+    "dense": {
+      "correct": 1,
+      "total": 12
+    },
+    "shifted": {
+      "correct": 0,
+      "total": 12
+    },
+    "standard": {
+      "correct": 2,
+      "total": 12
+    }
+  },
+  "wilson_95_descriptive": [
+    0.0287480892712918,
+    0.21827010276918848
+  ],
+  "interval_note": "Question-level descriptive interval; within-scene correlation means this is not a population confidence claim.",
+  "rows": [
+    {
+      "id": "shifted-100-base",
+      "pair_id": "shifted-100",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": null,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": null
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": false,
+        "spatial": false
+      }
+    },
+    {
+      "id": "standard-100-changed",
+      "pair_id": "standard-100",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": 0,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": null
+      },
+      "correct": {
+        "count": true,
+        "restock": false,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": true,
+        "spatial": false
+      }
+    },
+    {
+      "id": "dense-100-changed",
+      "pair_id": "dense-100",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 5,
+        "inventory_value": 344,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": false,
+        "spatial": false
+      }
+    },
+    {
+      "id": "shifted-100-changed",
+      "pair_id": "shifted-100",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": false,
+        "spatial": false
+      }
+    },
+    {
+      "id": "dense-100-base",
+      "pair_id": "dense-100",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 4,
+        "inventory_value": 430,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": 0,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": ""
+      },
+      "correct": {
+        "count": false,
+        "restock": true,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": false,
+        "spatial": false
+      }
+    },
+    {
+      "id": "standard-100-base",
+      "pair_id": "standard-100",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "correct": {
+        "count": false,
+        "restock": false,
+        "price_binding": false,
+        "misplacement": false,
+        "inventory_value": false,
+        "spatial": false
+      }
+    }
+  ],
+  "id": "run_20261206_192408_ab4c04",
+  "provider": "gemini",
+  "ablation": "text_only",
+  "timestamp": "2026-12-06T13:54:14.640420+00:00",
+  "responses": [
+    {
+      "id": "shifted-100-base",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": null,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": null
+      },
+      "raw": "{\n  \"count\": 0,\n  \"restock\": 0,\n  \"price_binding\": null,\n  \"misplacement\": 0,\n  \"inventory_value\": 0,\n  \"spatial\": null\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 420,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 1.212,
+      "parse_error": null
+    },
+    {
+      "id": "standard-100-changed",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": 0,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": null
+      },
+      "raw": "{\n  \"count\": 0,\n  \"restock\": 0,\n  \"price_binding\": 0,\n  \"misplacement\": 0,\n  \"inventory_value\": 0,\n  \"spatial\": null\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 421,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 1.014,
+      "parse_error": null
+    },
+    {
+      "id": "dense-100-changed",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked T35 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For T35, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T35, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to T35?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked T35, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T35, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "raw": "{\n  \"count\": null,\n  \"restock\": null,\n  \"price_binding\": null,\n  \"misplacement\": null,\n  \"inventory_value\": null,\n  \"spatial\": null\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 416,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 0.921,
+      "parse_error": null
+    },
+    {
+      "id": "shifted-100-changed",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "raw": "{\n  \"count\": null,\n  \"restock\": null,\n  \"price_binding\": null,\n  \"misplacement\": null,\n  \"inventory_value\": null,\n  \"spatial\": null\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 416,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 1.023,
+      "parse_error": null
+    },
+    {
+      "id": "dense-100-base",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked T35 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For T35, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T35, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to T35?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked T35, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T35, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": 0,
+        "restock": 0,
+        "price_binding": 0,
+        "misplacement": 0,
+        "inventory_value": 0,
+        "spatial": ""
+      },
+      "raw": "{\n  \"count\": 0,\n  \"restock\": 0,\n  \"price_binding\": 0,\n  \"misplacement\": 0,\n  \"inventory_value\": 0,\n  \"spatial\": \"\"\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 421,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 1.021,
+      "parse_error": null
+    },
+    {
+      "id": "standard-100-base",
+      "image_source_id": null,
+      "image_sha256": null,
+      "prompt_questions": [
+        {
+          "id": "count",
+          "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+          "answer_type": "integer"
+        },
+        {
+          "id": "restock",
+          "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+          "answer_type": "integer"
+        },
+        {
+          "id": "price_binding",
+          "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "misplacement",
+          "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "inventory_value",
+          "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+          "answer_type": "integer"
+        },
+        {
+          "id": "spatial",
+          "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+          "answer_type": "string"
+        }
+      ],
+      "answers": {
+        "count": null,
+        "restock": null,
+        "price_binding": null,
+        "misplacement": null,
+        "inventory_value": null,
+        "spatial": null
+      },
+      "raw": "{\n  \"count\": null,\n  \"restock\": null,\n  \"price_binding\": null,\n  \"misplacement\": null,\n  \"inventory_value\": null,\n  \"spatial\": null\n}",
+      "usage": {
+        "promptTokenCount": 366,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 416,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 366
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "elapsed_seconds": 0.818,
+      "parse_error": null
+    }
+  ],
+  "request_count": 6,
+  "successful_requests": 6,
+  "dataset_sha256": "f48325f4ba87920062bc513e5506623d9ed392a2b7aea552b178f643005932d4",
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "base_url": "",
+    "pairs": 3,
+    "ablation": "text_only"
+  }
+}

@@ -1,0 +1,1861 @@
+{
+  "model": "Oracle replay \u00b7 scorer sanity check",
+  "kind": "control",
+  "accuracy": 1.0,
+  "correct": 360,
+  "total": 360,
+  "missing_answers": 0,
+  "paired_count_accuracy": 1.0,
+  "count_delta_accuracy": 1.0,
+  "complete_pairs": 30,
+  "per_family": {
+    "count": {
+      "correct": 60,
+      "total": 60
+    },
+    "restock": {
+      "correct": 60,
+      "total": 60
+    },
+    "price_binding": {
+      "correct": 60,
+      "total": 60
+    },
+    "misplacement": {
+      "correct": 60,
+      "total": 60
+    },
+    "inventory_value": {
+      "correct": 60,
+      "total": 60
+    },
+    "spatial": {
+      "correct": 60,
+      "total": 60
+    }
+  },
+  "per_difficulty": {
+    "dense": {
+      "correct": 120,
+      "total": 120
+    },
+    "shifted": {
+      "correct": 120,
+      "total": 120
+    },
+    "standard": {
+      "correct": 120,
+      "total": 120
+    }
+  },
+  "wilson_95_descriptive": [
+    0.9894415591839967,
+    1
+  ],
+  "interval_note": "Question-level descriptive interval; within-scene correlation means this is not a population confidence claim.",
+  "rows": [
+    {
+      "id": "standard-100-base",
+      "pair_id": "standard-100",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-100-changed",
+      "pair_id": "standard-100",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-101-base",
+      "pair_id": "standard-101",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 3,
+        "restock": 3,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 366,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 3,
+        "restock": 3,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 366,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-101-changed",
+      "pair_id": "standard-101",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 2,
+        "restock": 4,
+        "price_binding": 122,
+        "misplacement": 6,
+        "inventory_value": 244,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 2,
+        "restock": 4,
+        "price_binding": 122,
+        "misplacement": 6,
+        "inventory_value": 244,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-102-base",
+      "pair_id": "standard-102",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 4,
+        "inventory_value": 1206,
+        "spatial": "R93"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 4,
+        "inventory_value": 1206,
+        "spatial": "R93"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-102-changed",
+      "pair_id": "standard-102",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1005,
+        "spatial": "R93"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1005,
+        "spatial": "R93"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-103-base",
+      "pair_id": "standard-103",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 2,
+        "inventory_value": 1062,
+        "spatial": "M42"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 2,
+        "inventory_value": 1062,
+        "spatial": "M42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-103-changed",
+      "pair_id": "standard-103",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 3,
+        "inventory_value": 885,
+        "spatial": "M42"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 3,
+        "inventory_value": 885,
+        "spatial": "M42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-104-base",
+      "pair_id": "standard-104",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 1,
+        "restock": 4,
+        "price_binding": 211,
+        "misplacement": 2,
+        "inventory_value": 211,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 4,
+        "price_binding": 211,
+        "misplacement": 2,
+        "inventory_value": 211,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-104-changed",
+      "pair_id": "standard-104",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 0,
+        "restock": 5,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 5,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-105-base",
+      "pair_id": "standard-105",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 0,
+        "inventory_value": 1050,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 0,
+        "inventory_value": 1050,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-105-changed",
+      "pair_id": "standard-105",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 1,
+        "inventory_value": 875,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 1,
+        "inventory_value": 875,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-106-base",
+      "pair_id": "standard-106",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1206,
+        "spatial": "K68"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1206,
+        "spatial": "K68"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-106-changed",
+      "pair_id": "standard-106",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 6,
+        "inventory_value": 1005,
+        "spatial": "K68"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 6,
+        "inventory_value": 1005,
+        "spatial": "K68"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-107-base",
+      "pair_id": "standard-107",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 1,
+        "restock": 3,
+        "price_binding": 169,
+        "misplacement": 5,
+        "inventory_value": 169,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 3,
+        "price_binding": 169,
+        "misplacement": 5,
+        "inventory_value": 169,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-107-changed",
+      "pair_id": "standard-107",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 0,
+        "restock": 4,
+        "price_binding": 169,
+        "misplacement": 6,
+        "inventory_value": 0,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 4,
+        "price_binding": 169,
+        "misplacement": 6,
+        "inventory_value": 0,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-108-base",
+      "pair_id": "standard-108",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 1,
+        "inventory_value": 469,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 1,
+        "inventory_value": 469,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-108-changed",
+      "pair_id": "standard-108",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 2,
+        "inventory_value": 402,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 2,
+        "inventory_value": 402,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-109-base",
+      "pair_id": "standard-109",
+      "variant": "base",
+      "difficulty": "standard",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 4,
+        "inventory_value": 350,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 4,
+        "inventory_value": 350,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "standard-109-changed",
+      "pair_id": "standard-109",
+      "variant": "changed",
+      "difficulty": "standard",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 5,
+        "inventory_value": 280,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 5,
+        "inventory_value": 280,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-100-base",
+      "pair_id": "dense-100",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 4,
+        "inventory_value": 430,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 4,
+        "inventory_value": 430,
+        "spatial": "T30"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-100-changed",
+      "pair_id": "dense-100",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 5,
+        "inventory_value": 344,
+        "spatial": "T30"
+      },
+      "predicted": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 86,
+        "misplacement": 5,
+        "inventory_value": 344,
+        "spatial": "T30"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-101-base",
+      "pair_id": "dense-101",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 122,
+        "misplacement": 4,
+        "inventory_value": 732,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 122,
+        "misplacement": 4,
+        "inventory_value": 732,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-101-changed",
+      "pair_id": "dense-101",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 610,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 610,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-102-base",
+      "pair_id": "dense-102",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 8,
+        "restock": 0,
+        "price_binding": 248,
+        "misplacement": 2,
+        "inventory_value": 1984,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 8,
+        "restock": 0,
+        "price_binding": 248,
+        "misplacement": 2,
+        "inventory_value": 1984,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-102-changed",
+      "pair_id": "dense-102",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 248,
+        "misplacement": 3,
+        "inventory_value": 1736,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 248,
+        "misplacement": 3,
+        "inventory_value": 1736,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-103-base",
+      "pair_id": "dense-103",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 187,
+        "misplacement": 3,
+        "inventory_value": 1309,
+        "spatial": "Q89"
+      },
+      "predicted": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 187,
+        "misplacement": 3,
+        "inventory_value": 1309,
+        "spatial": "Q89"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-103-changed",
+      "pair_id": "dense-103",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 187,
+        "misplacement": 4,
+        "inventory_value": 1122,
+        "spatial": "Q89"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 187,
+        "misplacement": 4,
+        "inventory_value": 1122,
+        "spatial": "Q89"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-104-base",
+      "pair_id": "dense-104",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 3,
+        "restock": 2,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 633,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 3,
+        "restock": 2,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 633,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-104-changed",
+      "pair_id": "dense-104",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 2,
+        "restock": 3,
+        "price_binding": 211,
+        "misplacement": 4,
+        "inventory_value": 422,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 2,
+        "restock": 3,
+        "price_binding": 211,
+        "misplacement": 4,
+        "inventory_value": 422,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-105-base",
+      "pair_id": "dense-105",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 228,
+        "misplacement": 2,
+        "inventory_value": 1368,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 228,
+        "misplacement": 2,
+        "inventory_value": 1368,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-105-changed",
+      "pair_id": "dense-105",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 228,
+        "misplacement": 3,
+        "inventory_value": 1140,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 228,
+        "misplacement": 3,
+        "inventory_value": 1140,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-106-base",
+      "pair_id": "dense-106",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 28,
+        "misplacement": 5,
+        "inventory_value": 140,
+        "spatial": "P24"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 28,
+        "misplacement": 5,
+        "inventory_value": 140,
+        "spatial": "P24"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-106-changed",
+      "pair_id": "dense-106",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 28,
+        "misplacement": 6,
+        "inventory_value": 112,
+        "spatial": "P24"
+      },
+      "predicted": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 28,
+        "misplacement": 6,
+        "inventory_value": 112,
+        "spatial": "P24"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-107-base",
+      "pair_id": "dense-107",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 8,
+        "restock": 0,
+        "price_binding": 58,
+        "misplacement": 4,
+        "inventory_value": 464,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 8,
+        "restock": 0,
+        "price_binding": 58,
+        "misplacement": 4,
+        "inventory_value": 464,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-107-changed",
+      "pair_id": "dense-107",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 7,
+        "restock": 1,
+        "price_binding": 58,
+        "misplacement": 5,
+        "inventory_value": 406,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 7,
+        "restock": 1,
+        "price_binding": 58,
+        "misplacement": 5,
+        "inventory_value": 406,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-108-base",
+      "pair_id": "dense-108",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 3,
+        "inventory_value": 335,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 3,
+        "inventory_value": 335,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-108-changed",
+      "pair_id": "dense-108",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 4,
+        "inventory_value": 268,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 4,
+        "inventory_value": 268,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-109-base",
+      "pair_id": "dense-109",
+      "variant": "base",
+      "difficulty": "dense",
+      "expected": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 54,
+        "misplacement": 3,
+        "inventory_value": 324,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 54,
+        "misplacement": 3,
+        "inventory_value": 324,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "dense-109-changed",
+      "pair_id": "dense-109",
+      "variant": "changed",
+      "difficulty": "dense",
+      "expected": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 54,
+        "misplacement": 4,
+        "inventory_value": 270,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 54,
+        "misplacement": 4,
+        "inventory_value": 270,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-100-base",
+      "pair_id": "shifted-100",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 2,
+        "price_binding": 155,
+        "misplacement": 3,
+        "inventory_value": 155,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-100-changed",
+      "pair_id": "shifted-100",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 3,
+        "price_binding": 155,
+        "misplacement": 4,
+        "inventory_value": 0,
+        "spatial": "T35"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-101-base",
+      "pair_id": "shifted-101",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 3,
+        "restock": 3,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 366,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 3,
+        "restock": 3,
+        "price_binding": 122,
+        "misplacement": 5,
+        "inventory_value": 366,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-101-changed",
+      "pair_id": "shifted-101",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 2,
+        "restock": 4,
+        "price_binding": 122,
+        "misplacement": 6,
+        "inventory_value": 244,
+        "spatial": "P51"
+      },
+      "predicted": {
+        "count": 2,
+        "restock": 4,
+        "price_binding": 122,
+        "misplacement": 6,
+        "inventory_value": 244,
+        "spatial": "P51"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-102-base",
+      "pair_id": "shifted-102",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 4,
+        "inventory_value": 1206,
+        "spatial": "R93"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 4,
+        "inventory_value": 1206,
+        "spatial": "R93"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-102-changed",
+      "pair_id": "shifted-102",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1005,
+        "spatial": "R93"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 2,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1005,
+        "spatial": "R93"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-103-base",
+      "pair_id": "shifted-103",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 2,
+        "inventory_value": 1062,
+        "spatial": "M42"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 2,
+        "inventory_value": 1062,
+        "spatial": "M42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-103-changed",
+      "pair_id": "shifted-103",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 3,
+        "inventory_value": 885,
+        "spatial": "M42"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 177,
+        "misplacement": 3,
+        "inventory_value": 885,
+        "spatial": "M42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-104-base",
+      "pair_id": "shifted-104",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 1,
+        "restock": 4,
+        "price_binding": 211,
+        "misplacement": 2,
+        "inventory_value": 211,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 4,
+        "price_binding": 211,
+        "misplacement": 2,
+        "inventory_value": 211,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-104-changed",
+      "pair_id": "shifted-104",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 0,
+        "restock": 5,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "P65"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 5,
+        "price_binding": 211,
+        "misplacement": 3,
+        "inventory_value": 0,
+        "spatial": "P65"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-105-base",
+      "pair_id": "shifted-105",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 0,
+        "inventory_value": 1050,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 0,
+        "inventory_value": 1050,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-105-changed",
+      "pair_id": "shifted-105",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 1,
+        "inventory_value": 875,
+        "spatial": "Q42"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 175,
+        "misplacement": 1,
+        "inventory_value": 875,
+        "spatial": "Q42"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-106-base",
+      "pair_id": "shifted-106",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1206,
+        "spatial": "K68"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 201,
+        "misplacement": 5,
+        "inventory_value": 1206,
+        "spatial": "K68"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-106-changed",
+      "pair_id": "shifted-106",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 6,
+        "inventory_value": 1005,
+        "spatial": "K68"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 1,
+        "price_binding": 201,
+        "misplacement": 6,
+        "inventory_value": 1005,
+        "spatial": "K68"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-107-base",
+      "pair_id": "shifted-107",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 1,
+        "restock": 3,
+        "price_binding": 169,
+        "misplacement": 5,
+        "inventory_value": 169,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 1,
+        "restock": 3,
+        "price_binding": 169,
+        "misplacement": 5,
+        "inventory_value": 169,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-107-changed",
+      "pair_id": "shifted-107",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 0,
+        "restock": 4,
+        "price_binding": 169,
+        "misplacement": 6,
+        "inventory_value": 0,
+        "spatial": "Q59"
+      },
+      "predicted": {
+        "count": 0,
+        "restock": 4,
+        "price_binding": 169,
+        "misplacement": 6,
+        "inventory_value": 0,
+        "spatial": "Q59"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-108-base",
+      "pair_id": "shifted-108",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 1,
+        "inventory_value": 469,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 7,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 1,
+        "inventory_value": 469,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-108-changed",
+      "pair_id": "shifted-108",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 2,
+        "inventory_value": 402,
+        "spatial": "R48"
+      },
+      "predicted": {
+        "count": 6,
+        "restock": 0,
+        "price_binding": 67,
+        "misplacement": 2,
+        "inventory_value": 402,
+        "spatial": "R48"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-109-base",
+      "pair_id": "shifted-109",
+      "variant": "base",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 4,
+        "inventory_value": 350,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 5,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 4,
+        "inventory_value": 350,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    },
+    {
+      "id": "shifted-109-changed",
+      "pair_id": "shifted-109",
+      "variant": "changed",
+      "difficulty": "shifted",
+      "expected": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 5,
+        "inventory_value": 280,
+        "spatial": "T79"
+      },
+      "predicted": {
+        "count": 4,
+        "restock": 0,
+        "price_binding": 70,
+        "misplacement": 5,
+        "inventory_value": 280,
+        "spatial": "T79"
+      },
+      "correct": {
+        "count": true,
+        "restock": true,
+        "price_binding": true,
+        "misplacement": true,
+        "inventory_value": true,
+        "spatial": true
+      }
+    }
+  ],
+  "id": "oracle",
+  "timestamp": "2026-12-06T12:48:26.421039+00:00",
+  "note": "CONTROL ONLY. Not a vision model result. The slot-only policy reads scene metadata and ignores misplaced SKU identity. Oracle replay verifies scoring plumbing, not benchmark validity."
+}

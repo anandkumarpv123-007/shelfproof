@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-06T12:48:05.002499+00:00",
+  "passed": true,
+  "scenes_checked": 60,
+  "questions_checked": 360,
+  "complete_pairs_checked": 30,
+  "checks": [
+    "independent answer recomputation",
+    "image SHA-256 integrity",
+    "byte-for-byte re-render reproducibility",
+    "paired count/value/misplacement intervention"
+  ],
+  "errors": []
+}

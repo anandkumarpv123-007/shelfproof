@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "pillow": "13.0.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "renderer_sha256": "94a8ea777ba622cd79669e35eeabf90fc99d37f6579ae2b60ce355ebe0353d9b",
+  "dataset_sha256": "f48325f4ba87920062bc513e5506623d9ed392a2b7aea552b178f643005932d4"
+}

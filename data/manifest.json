@@ -1,0 +1,15 @@
+{
+  "benchmark": "ShelfProof",
+  "version": "1.0.0",
+  "scenes": 60,
+  "questions": 360,
+  "pairs": 30,
+  "unique_image_hashes": 60,
+  "difficulties": [
+    "standard",
+    "dense",
+    "shifted"
+  ],
+  "intervention": "Replace one target-SKU box with the SKU of the next slot; geometry and all tags remain fixed.",
+  "oracle": "Structured scene + independently implemented validator. No evaluated model is used as an answer source."
+}

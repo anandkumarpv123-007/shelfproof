@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "standard-100-base",
+    "pair_id": "standard-100",
+    "variant": "base",
+    "seed": 100,
+    "difficulty": "standard",
+    "image": "images/standard-100-base.png",
+    "image_sha256": "a26b7bc7ca21e011ffb50db9d890b1dd81aab1940f6d59303884b565adeb6d2c",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-100-changed",
+    "pair_id": "standard-100",
+    "variant": "changed",
+    "seed": 100,
+    "difficulty": "standard",
+    "image": "images/standard-100-changed.png",
+    "image_sha256": "fd83666b6175e9b75b1389bc487cd7a13fdef83515302f7a468fcc34aa6ed704",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-101-base",
+    "pair_id": "standard-101",
+    "variant": "base",
+    "seed": 101,
+    "difficulty": "standard",
+    "image": "images/standard-101-base.png",
+    "image_sha256": "5cf68d1fbc7d9f1b7d1c2649ac2b6e3180f249eccaac81a3477121d1e0f097a6",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-101-changed",
+    "pair_id": "standard-101",
+    "variant": "changed",
+    "seed": 101,
+    "difficulty": "standard",
+    "image": "images/standard-101-changed.png",
+    "image_sha256": "8efeb4cb69d192f1e16b9c1763f0f47d04eeca776dc9abeef90947a7d7fe21a9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-102-base",
+    "pair_id": "standard-102",
+    "variant": "base",
+    "seed": 102,
+    "difficulty": "standard",
+    "image": "images/standard-102-base.png",
+    "image_sha256": "d085f46df9991440e0d47478895efe716892586388e7c8ed14baea700b10daca",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q42 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q42, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q42, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q42?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q42, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q42, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-102-changed",
+    "pair_id": "standard-102",
+    "variant": "changed",
+    "seed": 102,
+    "difficulty": "standard",
+    "image": "images/standard-102-changed.png",
+    "image_sha256": "97bd34f387fac0f6de80ac19e7569c34671deec8849d60f46ba0c1854e6eabf9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q42 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q42, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q42, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q42?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q42, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q42, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-103-base",
+    "pair_id": "standard-103",
+    "variant": "base",
+    "seed": 103,
+    "difficulty": "standard",
+    "image": "images/standard-103-base.png",
+    "image_sha256": "0a5d493f35f07db8ee072623121107e5e9a3c858a585910c93bc7050fa32b4a7",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q89 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q89, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q89, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q89?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q89, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q89, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-103-changed",
+    "pair_id": "standard-103",
+    "variant": "changed",
+    "seed": 103,
+    "difficulty": "standard",
+    "image": "images/standard-103-changed.png",
+    "image_sha256": "ed97e6ece16775effeca9687ca0cea1abace915cb6fb4fe77aedd9512fe12948",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q89 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q89, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q89, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q89?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q89, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q89, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-104-base",
+    "pair_id": "standard-104",
+    "variant": "base",
+    "seed": 104,
+    "difficulty": "standard",
+    "image": "images/standard-104-base.png",
+    "image_sha256": "1b6624893482b876eae9e8c5cc3c16bdcc732c938abd0bb404b293a5d39bc81c",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-104-changed",
+    "pair_id": "standard-104",
+    "variant": "changed",
+    "seed": 104,
+    "difficulty": "standard",
+    "image": "images/standard-104-changed.png",
+    "image_sha256": "00fecc75666dd66284e9ff5bd3f2dc74567afd75b79b44bb90b94d4c2a5a8925",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-105-base",
+    "pair_id": "standard-105",
+    "variant": "base",
+    "seed": 105,
+    "difficulty": "standard",
+    "image": "images/standard-105-base.png",
+    "image_sha256": "24a5b5004aa3c3c401ec3f665cd4dfa8e8ecb764e46ad068fc7aeb7a40ae9d2e",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-105-changed",
+    "pair_id": "standard-105",
+    "variant": "changed",
+    "seed": 105,
+    "difficulty": "standard",
+    "image": "images/standard-105-changed.png",
+    "image_sha256": "7c8b9ff13ca939de2cdda6106a21bc96b6658cc170b4ce386667ffc6ad0bbee3",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-106-base",
+    "pair_id": "standard-106",
+    "variant": "base",
+    "seed": 106,
+    "difficulty": "standard",
+    "image": "images/standard-106-base.png",
+    "image_sha256": "36c884c21c7d74803a2b4d3b0aea877519d1ae423eebe2f7d9373be40313267c",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T52 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T52, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T52, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T52?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T52, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T52, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-106-changed",
+    "pair_id": "standard-106",
+    "variant": "changed",
+    "seed": 106,
+    "difficulty": "standard",
+    "image": "images/standard-106-changed.png",
+    "image_sha256": "bcf04e7438a382ac925bdd08f3b5cdbeea43e2b54eb6fe4d89f203d81e3394f2",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T52 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T52, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T52, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T52?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T52, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T52, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-107-base",
+    "pair_id": "standard-107",
+    "variant": "base",
+    "seed": 107,
+    "difficulty": "standard",
+    "image": "images/standard-107-base.png",
+    "image_sha256": "dba5bee94f26b378597cdd2c8d9bb71b4545c7cb21ca7e32995258225d31dd4f",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-107-changed",
+    "pair_id": "standard-107",
+    "variant": "changed",
+    "seed": 107,
+    "difficulty": "standard",
+    "image": "images/standard-107-changed.png",
+    "image_sha256": "3a3348773b19083c9fcddb072e603683c7e9830cbe88a0cfc7689b54b5cfb86f",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-108-base",
+    "pair_id": "standard-108",
+    "variant": "base",
+    "seed": 108,
+    "difficulty": "standard",
+    "image": "images/standard-108-base.png",
+    "image_sha256": "ccd8cc4574a7719525d17941ea823272eaee3f8da917e347b7c21919679e8e3d",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-108-changed",
+    "pair_id": "standard-108",
+    "variant": "changed",
+    "seed": 108,
+    "difficulty": "standard",
+    "image": "images/standard-108-changed.png",
+    "image_sha256": "d952ac6275b895687c070e55e9ec57cb89f95766a31149cc1e2152a270b29e0e",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-109-base",
+    "pair_id": "standard-109",
+    "variant": "base",
+    "seed": 109,
+    "difficulty": "standard",
+    "image": "images/standard-109-base.png",
+    "image_sha256": "f33b5047f3b185782fcc151e5f8fbd16b7bc6fbad261f0c6e07f78fdaa766050",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "standard-109-changed",
+    "pair_id": "standard-109",
+    "variant": "changed",
+    "seed": 109,
+    "difficulty": "standard",
+    "image": "images/standard-109-changed.png",
+    "image_sha256": "d158229a0af817a1b2e055c3b7f97abcc5104d084c885f8116298567a95a024e",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-100-base",
+    "pair_id": "dense-100",
+    "variant": "base",
+    "seed": 100,
+    "difficulty": "dense",
+    "image": "images/dense-100-base.png",
+    "image_sha256": "31f7412cdf8c875a9cb5300bdbf52a72c8e63960588cc8ae2924d2d95dd4d16e",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T35 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T35, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T35, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T35?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T35, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T35, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-100-changed",
+    "pair_id": "dense-100",
+    "variant": "changed",
+    "seed": 100,
+    "difficulty": "dense",
+    "image": "images/dense-100-changed.png",
+    "image_sha256": "014d7033a42dc6bc497470c6119d5ee5e2dc0fa2cd7ec1e7bb723019638d0d91",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T35 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T35, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T35, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T35?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T35, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T35, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-101-base",
+    "pair_id": "dense-101",
+    "variant": "base",
+    "seed": 101,
+    "difficulty": "dense",
+    "image": "images/dense-101-base.png",
+    "image_sha256": "ad3e58f00783094cad3382b3ab14c1629f9ba86ff3dda24a4647e1759348ab68",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-101-changed",
+    "pair_id": "dense-101",
+    "variant": "changed",
+    "seed": 101,
+    "difficulty": "dense",
+    "image": "images/dense-101-changed.png",
+    "image_sha256": "07c07350601e9d730cbf1fb067093becb5e2f5157befe932c171a12c1b5bc16d",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-102-base",
+    "pair_id": "dense-102",
+    "variant": "base",
+    "seed": 102,
+    "difficulty": "dense",
+    "image": "images/dense-102-base.png",
+    "image_sha256": "f96ecee432faa388a79f1b627e9de4600bd3a12c930004e59867d14f85bebe89",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked R47 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For R47, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked R47, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to R47?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked R47, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to R47, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-102-changed",
+    "pair_id": "dense-102",
+    "variant": "changed",
+    "seed": 102,
+    "difficulty": "dense",
+    "image": "images/dense-102-changed.png",
+    "image_sha256": "cc5e4ba4676ddf1d2af990559f5b15dfcce0bb0e5a6d1f012bcedefc02f19dcc",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked R47 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For R47, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked R47, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to R47?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked R47, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to R47, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-103-base",
+    "pair_id": "dense-103",
+    "variant": "base",
+    "seed": 103,
+    "difficulty": "dense",
+    "image": "images/dense-103-base.png",
+    "image_sha256": "b950c083cd57d42982c8f5fbc0bf9dc07efea4cc6019bbe523ab948ebee03355",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T37 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T37, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T37, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T37?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T37, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T37, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-103-changed",
+    "pair_id": "dense-103",
+    "variant": "changed",
+    "seed": 103,
+    "difficulty": "dense",
+    "image": "images/dense-103-changed.png",
+    "image_sha256": "f559e43158dd0c6e76a56a3872c27e802916522fa748b9704863cb0cd4a6524c",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T37 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T37, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T37, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T37?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T37, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T37, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-104-base",
+    "pair_id": "dense-104",
+    "variant": "base",
+    "seed": 104,
+    "difficulty": "dense",
+    "image": "images/dense-104-base.png",
+    "image_sha256": "39aaf0bbeaa981e60b782340844ee08fb1fa651a7f9405c4a05ba66678a6f5b9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-104-changed",
+    "pair_id": "dense-104",
+    "variant": "changed",
+    "seed": 104,
+    "difficulty": "dense",
+    "image": "images/dense-104-changed.png",
+    "image_sha256": "de698d7e3e7feecc853881307757383b4670fda01c2277083b30a209a9747aa9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-105-base",
+    "pair_id": "dense-105",
+    "variant": "base",
+    "seed": 105,
+    "difficulty": "dense",
+    "image": "images/dense-105-base.png",
+    "image_sha256": "3be5e39b37f8ba08ee46f4a05849d4ad6d676c60c6d65d8566c65f82b3de994b",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-105-changed",
+    "pair_id": "dense-105",
+    "variant": "changed",
+    "seed": 105,
+    "difficulty": "dense",
+    "image": "images/dense-105-changed.png",
+    "image_sha256": "5a412b318f7588962dba6c24e130aec7e822a50c13d12f7b4650d6e35eda0dcb",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-106-base",
+    "pair_id": "dense-106",
+    "variant": "base",
+    "seed": 106,
+    "difficulty": "dense",
+    "image": "images/dense-106-base.png",
+    "image_sha256": "a75e06822ac393baa8f6bc772e3bd687ec57cc6c2f18a4d131d01342523fc51c",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K75 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K75, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K75, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K75?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K75, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K75, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-106-changed",
+    "pair_id": "dense-106",
+    "variant": "changed",
+    "seed": 106,
+    "difficulty": "dense",
+    "image": "images/dense-106-changed.png",
+    "image_sha256": "bdd18020737dab744f9b546457649fecccb926ad51eedd1521e8585e00c3f1c0",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K75 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K75, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K75, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K75?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K75, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K75, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-107-base",
+    "pair_id": "dense-107",
+    "variant": "base",
+    "seed": 107,
+    "difficulty": "dense",
+    "image": "images/dense-107-base.png",
+    "image_sha256": "b1126c29d91e95f721071572d1097f40608f802e1d8d2502efcdb2c4e43faec6",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-107-changed",
+    "pair_id": "dense-107",
+    "variant": "changed",
+    "seed": 107,
+    "difficulty": "dense",
+    "image": "images/dense-107-changed.png",
+    "image_sha256": "7f62cbbb69ff2097075987cb2562cf57f37e96f881587f1a87c8de7cdf0bd8b2",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-108-base",
+    "pair_id": "dense-108",
+    "variant": "base",
+    "seed": 108,
+    "difficulty": "dense",
+    "image": "images/dense-108-base.png",
+    "image_sha256": "3d2e4f52c9b54d20cfb09d5eed2f02db7bf1baf4fdde5d17f3e6eecf8ebe4ecd",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-108-changed",
+    "pair_id": "dense-108",
+    "variant": "changed",
+    "seed": 108,
+    "difficulty": "dense",
+    "image": "images/dense-108-changed.png",
+    "image_sha256": "c583de293777fab7d3e712cccf037e2ac774f4352d4270069a6a67bc3c9ecbdd",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-109-base",
+    "pair_id": "dense-109",
+    "variant": "base",
+    "seed": 109,
+    "difficulty": "dense",
+    "image": "images/dense-109-base.png",
+    "image_sha256": "f3a43448d47fe45547ada92a32a8ed43c6fca33865f2cf03c3bff275774c1d29",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dense-109-changed",
+    "pair_id": "dense-109",
+    "variant": "changed",
+    "seed": 109,
+    "difficulty": "dense",
+    "image": "images/dense-109-changed.png",
+    "image_sha256": "3b4abc098f2fd841860611f956dc3b93e71c38b8e1743912445bb56cef94f300",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-100-base",
+    "pair_id": "shifted-100",
+    "variant": "base",
+    "seed": 100,
+    "difficulty": "shifted",
+    "image": "images/shifted-100-base.png",
+    "image_sha256": "37a1e5e399495a15363b9e4ded2be1d25b4e54d4ce8cbb3a7ccb3bcb28fa478a",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-100-changed",
+    "pair_id": "shifted-100",
+    "variant": "changed",
+    "seed": 100,
+    "difficulty": "shifted",
+    "image": "images/shifted-100-changed.png",
+    "image_sha256": "a7e4e1002279ef6244cdfea3af2a589896d6192a3e0d04500d01c02dae1f067d",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked M70 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For M70, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked M70, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to M70?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked M70, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to M70, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-101-base",
+    "pair_id": "shifted-101",
+    "variant": "base",
+    "seed": 101,
+    "difficulty": "shifted",
+    "image": "images/shifted-101-base.png",
+    "image_sha256": "8e157e60d71a5ac120dafcfd518d5c01f8ab98113f4b0ef97d7493674432738b",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-101-changed",
+    "pair_id": "shifted-101",
+    "variant": "changed",
+    "seed": 101,
+    "difficulty": "shifted",
+    "image": "images/shifted-101-changed.png",
+    "image_sha256": "5ed61f37a7c497a6e5af0c6759341dece36d426dab83c5288d12e864eb59d265",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T80 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T80, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T80, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T80?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T80, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T80, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-102-base",
+    "pair_id": "shifted-102",
+    "variant": "base",
+    "seed": 102,
+    "difficulty": "shifted",
+    "image": "images/shifted-102-base.png",
+    "image_sha256": "e4cac83ca97ffbfd888ec52b9853d714114ed46e4ebe2976a7c7c7f379b09bfd",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q42 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q42, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q42, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q42?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q42, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q42, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-102-changed",
+    "pair_id": "shifted-102",
+    "variant": "changed",
+    "seed": 102,
+    "difficulty": "shifted",
+    "image": "images/shifted-102-changed.png",
+    "image_sha256": "f88613cac49607f3ece506ef10925faa26dc17a9a227cfb8ac237c97c305b202",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q42 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q42, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q42, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q42?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q42, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q42, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-103-base",
+    "pair_id": "shifted-103",
+    "variant": "base",
+    "seed": 103,
+    "difficulty": "shifted",
+    "image": "images/shifted-103-base.png",
+    "image_sha256": "5ec1154f56f9b96851c4d1959559f8152e9019c6a43c0f6ac6e3a7213d308ede",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q89 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q89, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q89, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q89?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q89, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q89, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-103-changed",
+    "pair_id": "shifted-103",
+    "variant": "changed",
+    "seed": 103,
+    "difficulty": "shifted",
+    "image": "images/shifted-103-changed.png",
+    "image_sha256": "ca8d2109b4193dcc320cafd52c61b5875cd34af4b834a87912eb84bc3f77ee74",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q89 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q89, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q89, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q89?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q89, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q89, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-104-base",
+    "pair_id": "shifted-104",
+    "variant": "base",
+    "seed": 104,
+    "difficulty": "shifted",
+    "image": "images/shifted-104-base.png",
+    "image_sha256": "41a6985bb0785f22c88f605f3f94e5a6952c4421830c7eb9c7b862a26af78e1b",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-104-changed",
+    "pair_id": "shifted-104",
+    "variant": "changed",
+    "seed": 104,
+    "difficulty": "shifted",
+    "image": "images/shifted-104-changed.png",
+    "image_sha256": "b8d839ab3fc3f7720c74c6409e45ff1f93805eb11614dd0db48b301410cd4ea4",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P34 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P34, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P34, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P34?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P34, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P34, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-105-base",
+    "pair_id": "shifted-105",
+    "variant": "base",
+    "seed": 105,
+    "difficulty": "shifted",
+    "image": "images/shifted-105-base.png",
+    "image_sha256": "bb6b5f90350ff0b2bbd99af5b2477e31bca00da98657bfdaf14d528cdfa208e0",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-105-changed",
+    "pair_id": "shifted-105",
+    "variant": "changed",
+    "seed": 105,
+    "difficulty": "shifted",
+    "image": "images/shifted-105-changed.png",
+    "image_sha256": "92be695e27c5d48a47baff744723007275542c5b030cbd075bbba872398fedc6",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked Q85 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For Q85, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked Q85, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to Q85?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked Q85, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to Q85, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-106-base",
+    "pair_id": "shifted-106",
+    "variant": "base",
+    "seed": 106,
+    "difficulty": "shifted",
+    "image": "images/shifted-106-base.png",
+    "image_sha256": "b2f860ccc15f21ba171a8ec6168a22e72f90fda7263136a447406934b95997b9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T52 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T52, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T52, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T52?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T52, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T52, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-106-changed",
+    "pair_id": "shifted-106",
+    "variant": "changed",
+    "seed": 106,
+    "difficulty": "shifted",
+    "image": "images/shifted-106-changed.png",
+    "image_sha256": "cb691b0273272b55e9eabf7afaae71b0474bc5c6e7cf09075f5955d2673213d7",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T52 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T52, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T52, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T52?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T52, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T52, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-107-base",
+    "pair_id": "shifted-107",
+    "variant": "base",
+    "seed": 107,
+    "difficulty": "shifted",
+    "image": "images/shifted-107-base.png",
+    "image_sha256": "7de66383b47eb74a03e8b838a455cd0ac6027e3cb07281a816b0f729bb45a555",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-107-changed",
+    "pair_id": "shifted-107",
+    "variant": "changed",
+    "seed": 107,
+    "difficulty": "shifted",
+    "image": "images/shifted-107-changed.png",
+    "image_sha256": "0e53104a9e36ee7e0856449b258bf710fd2febdd51ab2e6b2dbaed48efe5b0ae",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked T59 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For T59, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked T59, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to T59?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked T59, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to T59, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-108-base",
+    "pair_id": "shifted-108",
+    "variant": "base",
+    "seed": 108,
+    "difficulty": "shifted",
+    "image": "images/shifted-108-base.png",
+    "image_sha256": "53e5130a60508ee0d727f14997224c076112678b85e17b046880cabd7cccb5f8",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-108-changed",
+    "pair_id": "shifted-108",
+    "variant": "changed",
+    "seed": 108,
+    "difficulty": "shifted",
+    "image": "images/shifted-108-changed.png",
+    "image_sha256": "bfbf12ed65405c995fdb9bda90ba7ac2861228c69ff3682dd9763bcf07c8d724",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked K96 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For K96, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked K96, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to K96?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked K96, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to K96, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-109-base",
+    "pair_id": "shifted-109",
+    "variant": "base",
+    "seed": 109,
+    "difficulty": "shifted",
+    "image": "images/shifted-109-base.png",
+    "image_sha256": "a7d7b7c2f9d815e785818d7e22f4f6c600cc7b8520f749160dfbbdb11c53c410",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  },
+  {
+    "id": "shifted-109-changed",
+    "pair_id": "shifted-109",
+    "variant": "changed",
+    "seed": 109,
+    "difficulty": "shifted",
+    "image": "images/shifted-109-changed.png",
+    "image_sha256": "c1d982204025a8be14c9b5e9a748eca30d056018ca1e40069b26f9afc3c4b2e9",
+    "questions": [
+      {
+        "id": "count",
+        "question": "How many individual boxes marked P65 are visible across the entire shelf? Count boxes, not shelf tags.",
+        "answer_type": "integer"
+      },
+      {
+        "id": "restock",
+        "question": "For P65, how many additional units are needed to meet its MIN on the shelf tag? Count all boxes marked P65, even in other slots. Return max(0, MIN minus visible count).",
+        "answer_type": "integer"
+      },
+      {
+        "id": "price_binding",
+        "question": "What is the unit price in INR on the shelf tag assigned to P65?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "misplacement",
+        "question": "Across all slots, how many boxes have a printed SKU different from the shelf tag immediately below their own slot?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "inventory_value",
+        "question": "What is the total value in INR of all visible boxes marked P65, using its assigned shelf-tag price?",
+        "answer_type": "integer"
+      },
+      {
+        "id": "spatial",
+        "question": "Which SKU is on the shelf tag immediately to the right of the tag assigned to P65, in the same row? Return the SKU string.",
+        "answer_type": "string"
+      }
+    ]
+  }
+]
