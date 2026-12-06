@@ -4,8 +4,6 @@
 
 Code_Forge AI | Innodata AI Hackathon 2026 | Track 2: Visual Task Factory
 
-Team leader: GAJJI UDAY KIRAN
-
 ShelfProof generates shelf images, six visual question families, independently recomputed reference answers, and paired scenes in which one product code changes. It scores conventional OCR or API vision models without sending reference answers to the provider.
 
 ## Start on Windows
@@ -35,7 +33,7 @@ Open http://localhost:8080 if a browser does not open automatically. Use `--port
 docker compose up --build
 ```
 
-Open http://localhost:8080. Compose binds only to the local host. The `runs/` folder is mounted so evaluation evidence persists. Docker packaging is supplied; it was not executed in the build environment because Docker was unavailable. Python startup and HTTP routes were executed and tested.
+Open http://localhost:8080. Compose binds only to the local host. The `runs/` folder is mounted so evaluation evidence persists. The Docker image was built on Docker Desktop. All 43 tests passed inside the image, and an actual container startup and HTTP/PNG smoke test passed. Logs are in docs/docker_test_results.txt and docs/docker_smoke_test.json.
 
 ## What is implemented
 
@@ -49,7 +47,7 @@ Open http://localhost:8080. Compose binds only to the local host. The `runs/` fo
 - Gemini, OpenAI-compatible and Anthropic image adapters; raw response, model ID, usage, latency and image hash retention.
 - No-image and wrong-image experiments; exact-match accuracy and paired count accuracy.
 - Import/export, command-line generation and scoring, Windows launcher and Docker configuration.
-- An executed image-only Tesseract baseline and 40 automated tests.
+- An executed image-only Tesseract baseline and 43 automated tests.
 
 ## Measured evidence shipped with this project
 
@@ -138,3 +136,6 @@ Use the IDs in `data/tasks.json`. Import through the dashboard or run `python cl
 This is a benchmark for structured synthetic shelf illustrations, not a deployed store-camera inventory product. It has one renderer family, fixed shelf geometry and six target positions. The independent validator shares the scene specification, so arithmetic agreement does not independently establish visual readability. One standard image was visually inspected; the rest were checked programmatically. Full visual inspection across all new styles is still needed.
 
 The conditions reuse seeds and the six questions within each scene are correlated. Treat the pilot as descriptive. The exported question-level Wilson interval is not a population or independence claim. Generalisation to photographs, occlusion, new fonts and unseen store layouts has not been established. Model providers may change supported IDs, API behaviour and prices; Gemini 3.5 Flash Lite has genuine image-input evaluation evidence. Other provider adapters have mocked response-parsing tests and still require live-key verification.
+
+## Canonical images and rendering portability
+The default validator checks canonical image hashes, reference values, paired edits and repeatability within the current runtime. It reports cross-runtime byte reproduction separately. The tested Docker renderer differs from the original canonical PNG bytes, and the warning remains visible. Use python cli.py validate --strict-render to require exact original-byte reproduction. See docs/TRACK_2_SCOPE.md for the full scope and limitation.

@@ -1,0 +1,48 @@
+test_delta_not_pair_accuracy (test_benchmark.BenchmarkTests.test_delta_not_pair_accuracy) ... ok
+test_endpoint_requires_https (test_benchmark.BenchmarkTests.test_endpoint_requires_https) ... ok
+test_export_hashes_and_answer_separation (test_benchmark.BenchmarkTests.test_export_hashes_and_answer_separation) ... ok
+test_known_fixture (test_benchmark.BenchmarkTests.test_known_fixture) ... ok
+test_no_image_request_and_no_key_in_url (test_benchmark.BenchmarkTests.test_no_image_request_and_no_key_in_url) ... ok
+test_numeric_scoring_strict (test_benchmark.BenchmarkTests.test_numeric_scoring_strict) ... ok
+test_pair_interventions_450_pairs (test_benchmark.BenchmarkTests.test_pair_interventions_450_pairs) ... ok
+test_parser (test_benchmark.BenchmarkTests.test_parser) ... ok
+test_png_has_no_oracle_metadata (test_benchmark.BenchmarkTests.test_png_has_no_oracle_metadata) ... ok
+test_reproducible (test_benchmark.BenchmarkTests.test_reproducible) ... ok
+test_request_has_image_without_oracle (test_benchmark.BenchmarkTests.test_request_has_image_without_oracle) ... ok
+test_restock_not_negative (test_benchmark.BenchmarkTests.test_restock_not_negative) ... ok
+test_seeds_change_evidence (test_benchmark.BenchmarkTests.test_seeds_change_evidence) ... ok
+test_string_scoring (test_benchmark.BenchmarkTests.test_string_scoring) ... ok
+test_target_locations_vary (test_benchmark.BenchmarkTests.test_target_locations_vary) ... ok
+test_validator_rejects_corrupt_answer (test_benchmark.BenchmarkTests.test_validator_rejects_corrupt_answer) ... ok
+test_visible_localized_change (test_benchmark.BenchmarkTests.test_visible_localized_change) ... ok
+test_wrong_and_missing_predictions (test_benchmark.BenchmarkTests.test_wrong_and_missing_predictions) ... ok
+test_actionable_error_without_key (test_provider_errors.ProviderErrorTests.test_actionable_error_without_key) ... ok
+test_bounded_error (test_provider_errors.ProviderErrorTests.test_bounded_error) ... ok
+test_html_omitted (test_provider_errors.ProviderErrorTests.test_html_omitted) ... ok
+test_invalid_model (test_provider_errors.ProviderErrorTests.test_invalid_model) ... ok
+test_model_normalization (test_provider_errors.ProviderErrorTests.test_model_normalization) ... ok
+test_does_not_retry_404 (test_rate_limits.RateLimitTests.test_does_not_retry_404) ... ok
+test_honors_provider_hint (test_rate_limits.RateLimitTests.test_honors_provider_hint) ... ok
+test_honors_retry_after_header (test_rate_limits.RateLimitTests.test_honors_retry_after_header) ... ok
+test_long_advice_not_shortened_into_retry (test_rate_limits.RateLimitTests.test_long_advice_not_shortened_into_retry) ... ok
+test_retry_429_then_success (test_rate_limits.RateLimitTests.test_retry_429_then_success) ... ok
+test_retry_exhaustion_bounded (test_rate_limits.RateLimitTests.test_retry_exhaustion_bounded) ... ok
+test_preserves_wrong_answers_and_parent (test_recovery.RecoveryTests.test_preserves_wrong_answers_and_parent) ... ok
+test_rejects_selective_rerun_of_valid_answer (test_recovery.RecoveryTests.test_rejects_selective_rerun_of_valid_answer) ... ok
+test_repeated_transport_failure_still_incorrect (test_recovery.RecoveryTests.test_repeated_transport_failure_still_incorrect) ... ok
+test_provider_response_parsing (test_server.AdapterTests.test_provider_response_parsing) ... ok
+test_failed_provider_has_explicit_error (test_server.ServerTests.test_failed_provider_has_explicit_error) ... ok
+test_image_and_scene (test_server.ServerTests.test_image_and_scene) ... ok
+test_post_without_session_token_rejected (test_server.ServerTests.test_post_without_session_token_rejected) ... ok
+test_public_download_answer_free (test_server.ServerTests.test_public_download_answer_free) ... ok
+test_run_pipeline_with_mocked_provider (test_server.ServerTests.test_run_pipeline_with_mocked_provider) ... ok
+test_state_does_not_publish_answer_manifest (test_server.ServerTests.test_state_does_not_publish_answer_manifest) ... ok
+test_static_assets_served (test_server.ServerTests.test_static_assets_served) ... ok
+test_cross_runtime_difference_remains_visible_and_strict_failure (test_validation.ValidationTests.test_cross_runtime_difference_remains_visible_and_strict_failure) ... ok
+test_detects_tampered_canonical_bytes (test_validation.ValidationTests.test_detects_tampered_canonical_bytes) ... ok
+test_detects_tampered_oracle (test_validation.ValidationTests.test_detects_tampered_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 9.921s
+
+OK

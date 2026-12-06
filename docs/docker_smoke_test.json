@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-06T14:33:58.392010+00:00",
+  "image": "shelfproof:innodata",
+  "dashboard_http": 200,
+  "generated_image_png": true,
+  "scenes": 60,
+  "tests_passed": 43,
+  "note": "Actual Docker CMD startup and local HTTP smoke test. No API keys or model requests used."
+}
